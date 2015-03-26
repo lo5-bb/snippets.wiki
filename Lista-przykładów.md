@@ -77,4 +77,8 @@
   - Tranformacje
 
 9. Gotowe przykłady
-  - 
+  - numerowanie strony
+  - fontawesome
+  - Integracja z facebookiem (like button)
+  - z twitterem (share button)
+  
