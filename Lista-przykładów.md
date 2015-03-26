@@ -1,6 +1,7 @@
 1. Wprowadzenie
   - Podstawowa struktura
   - Wczytywanie CSS (link)
+  - Komentarze
    
 2. Podstawy - start CSS
   - Pogrubienia, pochylenia
@@ -8,10 +9,11 @@
     - Formatowanie tekstu
   - Pogrubienia, pochylenia
   - Nagłówki
-  - Cytaty (blockquote)
+  - Cytaty (blockquote, q, cite)
   - Kod komputerowy (code, pre)
   - Hiperłącza 
-  - Inne (sup, sub, abbr, 
+    - Pseudoklasy (:hover, :link, :active)
+  - Inne (sup, sub, abbr, del, ins) 
 
 3. CSS
   - Klasy
@@ -37,3 +39,7 @@
   - Grupowanie elementów
   - Nowe elementy (number, email, itp)
   
+8. Zaawansowany CSS
+  - Div, span
+  - Tworzenie layoutu
+  - Responsywne strony
