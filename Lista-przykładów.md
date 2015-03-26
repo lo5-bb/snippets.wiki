@@ -9,7 +9,6 @@
     - Formatowanie tekstu
     - Zmiana czcionki
     - line-height
-    
   - Pogrubienia, pochylenia
   - Nagłówki
   - Cytaty (blockquote, q, cite)
@@ -34,7 +33,7 @@
     - border-radius
     - width/height
     - maginesy/paddingi
-    - position (relative, absolute, static, fixed, sticky (?))
+  - position (relative, absolute, static, fixed, sticky (?))
     - z-index
   - Spany
 
