@@ -4,13 +4,12 @@
   - Komentarze
    
 2. Podstawy - start CSS
-  - Pogrubienia, pochylenia
   - Znaki nowej linii, akapity
-    - Formatowanie tekstu
+  - Nagłówki
+  - Pogrubienia, pochylenia
+  - Formatowanie tekstu
     - Zmiana czcionki
     - line-height
-  - Pogrubienia, pochylenia
-  - Nagłówki
   - Cytaty (blockquote, q, cite)
   - Kod komputerowy (code, pre)
   - Hiperłącza 
