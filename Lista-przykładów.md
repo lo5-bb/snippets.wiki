@@ -68,7 +68,9 @@
   - Grupowanie elementów
   - Nowe elementy (number, email, itp)
   
-8. Zaawansowany CSS
+8. Zaawansowane
+  - Audio
+  - Video
   - Tworzenie layoutu
   - Responsywne strony
   - Animacje
