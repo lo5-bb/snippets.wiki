@@ -7,31 +7,62 @@
   - Pogrubienia, pochylenia
   - Znaki nowej linii, akapity
     - Formatowanie tekstu
+    - Zmiana czcionki
+    - line-height
+    
   - Pogrubienia, pochylenia
   - Nagłówki
   - Cytaty (blockquote, q, cite)
   - Kod komputerowy (code, pre)
   - Hiperłącza 
-    - Pseudoklasy (:hover, :link, :active)
+    - Pseudoklasy (:hover, :link, :active, :visited)
+    - atrybut `target`
   - Inne (sup, sub, abbr, del, ins) 
 
-3. CSS
+  * ładnie sformatowany fragment jakiejś książki 
+    - line-height, pierwszy znak (:first-letter)
+    - Numerowanie rozdziałów
+    - Przypisy
+    - numery stron
+    - zdjęcie autora
+
+3. Div, span i inne
   - Klasy
   - Identyfikatory 
+  - Divy
+    - Border
+    - border-radius
+    - width/height
+    - maginesy/paddingi
+    - position (relative, absolute, static, fixed, sticky (?))
+    - z-index
+  - Spany
 
 4. Obrazki
   - Podstawy
+  - atrybuty `alt`
+  - `<figure>`
   - Pozycjonowanie
+     - float
 
 5. Listy
   - Numerowane
   - Punktowane
+    - zmiana numerowania
+    - wlasne numerowanie
   - Zagnieżdżone
   - Listy definicji (dd, dt, dl)
+
+  * rozwijane menu
 
 6. Tabele
   - Formatowanie tabel
      - style: odd, even, nth-child (dużo przykładów)
+  - Nagłówki
+  - Łączenie kolumn i wierszy
+  - `<tbody>`, `<thead>`, `<tfoot>`
+
+  * tabela z użytkownikami (img, kolorowanie wierszy)
 
 7. Formularze
   - Proste elementy
@@ -40,6 +71,10 @@
   - Nowe elementy (number, email, itp)
   
 8. Zaawansowany CSS
-  - Div, span
   - Tworzenie layoutu
   - Responsywne strony
+  - Animacje
+  - Tranformacje
+
+9. Gotowe przykłady
+  - 
