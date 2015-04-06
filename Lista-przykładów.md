@@ -32,14 +32,15 @@
     - border-radius
     - width/height
     - maginesy/paddingi
-  - position (relative, absolute, static, fixed, sticky (?))
-    - z-index
+  
   - Spany
 
 4. Obrazki
   - Podstawy
   - atrybuty `alt`
   - `<figure>`
+  - position (relative, absolute, static, fixed, sticky (?))
+    - z-index
   - Pozycjonowanie
      - float
 
