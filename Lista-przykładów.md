@@ -6,6 +6,7 @@
 2. Podstawy - start CSS
   - Znaki nowej linii, akapity
   - Nagłówki
+  - Kolory
   - Pogrubienia, pochylenia
   - Formatowanie tekstu
     - Zmiana czcionki
